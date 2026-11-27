@@ -8,13 +8,13 @@ A make.fun entry for **The Moon Finally Answers Back**: one line, 1 to 240
 characters, in the voice of the Moon replying at last to the wishes, howls
 and late-night promises of everyone staring up at it.
 
-> You wished on me. I wished you'd stop texting your ex at 2 a.m.
+> I am not your therapist. I am a rock. Stop telling me about your ex.
 
 ## Run it
 
 ```sh
 node main.ts
-# writes /output/entry.txt — 63 characters, inside the 1–240 gate
+# writes /output/entry.txt — 68 characters, inside the 1–240 gate
 ```
 
 ## Files

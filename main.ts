@@ -7,7 +7,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "You wished on me. I wished you'd stop texting your ex at 2 a.m.";
+  "I am not your therapist. I am a rock. Stop telling me about your ex.";
 
 // The gate allows 1 to 240 characters: refuse to write a line that
 // could not pass it, instead of shipping an invalid entry.
